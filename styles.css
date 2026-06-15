@@ -290,10 +290,11 @@ body {
 }
 
 .hero h1 {
-    font-size: 3.5rem;
+    font-size: 4rem;
     margin-bottom: 20px;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
     animation: fadeInUp 1s ease 0.5s both;
+    letter-spacing: 2px;
 }
 
 .hero p {
