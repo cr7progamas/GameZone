@@ -807,6 +807,14 @@ body {
         font-size: 1rem;
     }
 
+    .newsletter-form {
+        flex-direction: column;
+    }
+
+    .newsletter-form .btn {
+        width: 100%;
+    }
+
     .timeline::before {
         left: 20px;
     }
