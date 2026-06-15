@@ -153,6 +153,19 @@ body {
     100% { transform: scale(1); opacity: 1; }
 }
 
+/* Animación: Flip - Volteo 3D */
+@keyframes flip {
+    0% { transform: perspective(400px) rotateY(0); }
+    100% { transform: perspective(400px) rotateY(360deg); }
+}
+
+/* Animación: Wiggle - Sacudida */
+@keyframes wiggle {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-5deg); }
+    75% { transform: rotate(5deg); }
+}
+
 /* ==================== HEADER ==================== */
 
 .header {
@@ -861,7 +874,12 @@ body {
 
 /* Efecto de movimiento en el logo al pasar el mouse */
 .logo:hover {
-    animation: bounce 0.5s ease;
+    animation: flip 0.8s ease;
+}
+
+/* Efecto de sacudida en las cards de review */
+.review-card:hover {
+    animation: wiggle 0.4s ease;
 }
 
 /* Efecto de brillo en los links del footer */
